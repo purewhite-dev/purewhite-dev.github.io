@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.purewhite.passkeytest",
+      "sha256_cert_fingerprints": [
+        "69:A1:B7:89:49:FF:2A:43:77:44:88:EC:32:40:C5:09:A3:CE:B8:E0:F4:C1:4A:69:23:CB:14:B1:58:68:26:FB"
+      ]
+    }
+  }
+]
